@@ -1,59 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Neeraj Yadav, full-stack, 3D web and AI developer">
-<defs>
-<linearGradient id="glow" x2="0%" y2="100%">
-<stop stop-color="#f97316" stop-opacity=".5"/>
-<stop offset="100%" stop-color="#f97316" stop-opacity=".02"/>
-</linearGradient>
-<linearGradient id="edge">
-<stop stop-color="#9a3412"/>
-<stop offset="1" stop-color="#fb923c"/>
-</linearGradient>
-</defs>
-<rect x="1" y="1" width="998" height="248" rx="18" fill="#09090b" stroke="#29292e"/>
-<path d="M52 36h54" stroke="#f97316" stroke-width="3"/>
-<text x="50" y="98" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" fill="#fafafa" text-anchor="start">neeraj yadav</text>
-<g opacity="1">
-<text x="52" y="151" font-family="Consolas,monospace" font-size="27" font-weight="600" fill="#fb923c" text-anchor="start">build more.</text>
-<rect x="239" y="129" width="3" height="27" fill="#fb923c">
-<animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
-</rect>
-<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="6s" begin="-6s" repeatCount="indefinite"/>
-</g>
-<g opacity="0">
-<text x="52" y="151" font-family="Consolas,monospace" font-size="27" font-weight="600" fill="#fb923c" text-anchor="start">break more.</text>
-<rect x="239" y="129" width="3" height="27" fill="#fb923c">
-<animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
-</rect>
-<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="6s" begin="-4s" repeatCount="indefinite"/>
-</g>
-<g opacity="0">
-<text x="52" y="151" font-family="Consolas,monospace" font-size="27" font-weight="600" fill="#fb923c" text-anchor="start">fix more.</text>
-<rect x="207" y="129" width="3" height="27" fill="#fb923c">
-<animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
-</rect>
-<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="6s" begin="-2s" repeatCount="indefinite"/>
-</g>
-<text x="52" y="197" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#a1a1aa" text-anchor="start">b.tech cse  &#183;  full-stack, 3d web &amp; ai</text>
-<path d="M530 42v166" stroke="#27272a"/>
-<text x="573" y="57" font-family="Consolas,monospace" font-size="14" font-weight="400" fill="#a1a1aa" text-anchor="start">PUBLIC CONTRIBUTIONS  /  52 WEEKS</text>
-<text x="572" y="101" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" fill="#fafafa" text-anchor="start">43</text>
-<text x="630" y="99" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#a1a1aa" text-anchor="start">across 16 active repositories</text>
-<path d="M575 179.0h374" stroke="#252528"/>
-<path d="M575 158.33333333333334h374" stroke="#252528"/>
-<path d="M575 137.66666666666666h374" stroke="#252528"/>
-<path d="M575 117.0h374" stroke="#252528"/>
-<path d="M575.0 179.0 L582.3 179.0 L589.7 179.0 L597.0 179.0 L604.3 179.0 L611.7 179.0 L619.0 179.0 L626.3 179.0 L633.7 179.0 L641.0 179.0 L648.3 117.0 L655.7 179.0 L663.0 132.5 L670.3 148.0 L677.7 179.0 L685.0 179.0 L692.3 179.0 L699.7 179.0 L707.0 179.0 L714.3 179.0 L721.7 179.0 L729.0 140.2 L736.3 179.0 L743.7 179.0 L751.0 179.0 L758.3 179.0 L765.7 179.0 L773.0 179.0 L780.3 179.0 L787.7 132.5 L795.0 179.0 L802.3 179.0 L809.7 179.0 L817.0 179.0 L824.3 179.0 L831.7 179.0 L839.0 179.0 L846.3 179.0 L853.7 179.0 L861.0 179.0 L868.3 179.0 L875.7 179.0 L883.0 179.0 L890.3 179.0 L897.7 179.0 L905.0 179.0 L912.3 179.0 L919.7 179.0 L927.0 179.0 L934.3 117.0 L941.7 148.0 L949.0 163.5 V179 H575Z" fill="url(#glow)">
-<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.8;1" dur="3.2s" fill="freeze"/>
-</path>
-<path d="M575.0 179.0 L582.3 179.0 L589.7 179.0 L597.0 179.0 L604.3 179.0 L611.7 179.0 L619.0 179.0 L626.3 179.0 L633.7 179.0 L641.0 179.0 L648.3 117.0 L655.7 179.0 L663.0 132.5 L670.3 148.0 L677.7 179.0 L685.0 179.0 L692.3 179.0 L699.7 179.0 L707.0 179.0 L714.3 179.0 L721.7 179.0 L729.0 140.2 L736.3 179.0 L743.7 179.0 L751.0 179.0 L758.3 179.0 L765.7 179.0 L773.0 179.0 L780.3 179.0 L787.7 132.5 L795.0 179.0 L802.3 179.0 L809.7 179.0 L817.0 179.0 L824.3 179.0 L831.7 179.0 L839.0 179.0 L846.3 179.0 L853.7 179.0 L861.0 179.0 L868.3 179.0 L875.7 179.0 L883.0 179.0 L890.3 179.0 L897.7 179.0 L905.0 179.0 L912.3 179.0 L919.7 179.0 L927.0 179.0 L934.3 117.0 L941.7 148.0 L949.0 163.5" fill="none" stroke="url(#edge)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="100 100">
-<animate attributeName="stroke-dashoffset" values="100;100;0" keyTimes="0;0.08;1" dur="2.9s" fill="freeze"/>
-</path>
-<g>
-<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.94;1" dur="3.1s" fill="freeze"/>
-<circle cx="949" cy="163.5" r="4" fill="#fdba74"/>
-<circle cx="949" cy="163.5" r="8" fill="#fb923c" opacity=".3">
-<animate attributeName="r" values="5;13;5" dur="3s" repeatCount="indefinite"/>
-</circle>
-</g>
-<text x="574" y="214" font-family="Consolas,monospace" font-size="14" font-weight="400" fill="#a1a1aa" text-anchor="start">weekly totals  &#183;  through 30 dec 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Neeraj Yadav — Full-Stack, 3D Web and AI Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="55%" stop-color="#09090f"/>
+      <stop offset="100%" stop-color="#0e0c14"/>
+    </linearGradient>
+    <radialGradient id="ambientGlow" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#ea580c" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="50%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fdba74"/>
+    </linearGradient>
+    <linearGradient id="areaGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Dark Rounded Card -->
+  <rect x="2" y="2" width="1196" height="356" rx="28" fill="url(#bgGrad)" stroke="#2a2a38" stroke-width="3"/>
+  <rect x="2" y="2" width="1196" height="356" rx="28" fill="url(#ambientGlow)"/>
+
+  <!-- Top Chunky Accent Strip -->
+  <rect x="48" y="42" width="84" height="6" rx="3" fill="url(#accentGrad)"/>
+
+  <!-- Status Pill -->
+  <rect x="150" y="31" width="338" height="28" rx="14" fill="#13131c" stroke="#2d2d3d" stroke-width="2"/>
+  <circle cx="170" cy="45" r="5" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="186" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#e4e4e7">OPEN TO INTERNSHIPS &amp; IT ROLES</text>
+
+  <!-- Hero Title -->
+  <text x="48" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="1" fill="#ffffff">NEERAJ YADAV</text>
+
+  <!-- Animated Role Switcher -->
+  <g opacity="1">
+    <text x="50" y="192" font-family="Consolas, monospace" font-size="29" font-weight="700" fill="#fb923c">Full-Stack Web Developer</text>
+    <rect x="448" y="167" width="4" height="30" rx="2" fill="#fb923c">
+      <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
+    </rect>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="7.5s" begin="-7.5s" repeatCount="indefinite"/>
+  </g>
+  <g opacity="0">
+    <text x="50" y="192" font-family="Consolas, monospace" font-size="29" font-weight="700" fill="#fb923c">3D &amp; Real-Time App Builder</text>
+    <rect x="482" y="167" width="4" height="30" rx="2" fill="#fb923c">
+      <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
+    </rect>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="7.5s" begin="-5s" repeatCount="indefinite"/>
+  </g>
+  <g opacity="0">
+    <text x="50" y="192" font-family="Consolas, monospace" font-size="29" font-weight="700" fill="#fb923c">AI &amp; Power BI Explorer</text>
+    <rect x="415" y="167" width="4" height="30" rx="2" fill="#fb923c">
+      <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
+    </rect>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="7.5s" begin="-2.5s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Subtitle Pills -->
+  <rect x="48" y="226" width="560" height="44" rx="14" fill="#101018" stroke="#262635" stroke-width="2"/>
+  <text x="68" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#d4d4d8">B.Sc. Computer Science (2024&#x2013;2027)  &#183;  Mumbai, India</text>
+
+  <text x="50" y="310" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#9ca3af">REACT  &#183;  TYPESCRIPT  &#183;  NODE.JS  &#183;  THREE.JS  &#183;  MONGODB  &#183;  POWER BI</text>
+
+  <!-- Right Chunky Telemetry Panel -->
+  <rect x="684" y="32" width="468" height="296" rx="22" fill="#0d0d14" stroke="#2a2a38" stroke-width="2.5"/>
+  <text x="716" y="72" font-family="Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1.2" fill="#fb923c">GITHUB ACTIVITY  /  52 WEEKS</text>
+  <text x="716" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" fill="#ffffff">43</text>
+  <text x="792" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#e4e4e7">Public Contributions</text>
+  <text x="792" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#9ca3af">across 18 repositories</text>
+
+  <!-- Gridlines -->
+  <path d="M720 262 H1116" stroke="#232330" stroke-width="1.5"/>
+  <path d="M720 234 H1116" stroke="#232330" stroke-width="1.5"/>
+  <path d="M720 206 H1116" stroke="#232330" stroke-width="1.5"/>
+  <path d="M720 178 H1116" stroke="#232330" stroke-width="1.5"/>
+
+  <!-- Sparkline Fill & Thick Stroke -->
+  <path d="M720.0 262.0 L727.6 262.0 L735.2 262.0 L742.8 262.0 L750.5 262.0 L758.1 262.0 L765.7 262.0 L773.3 262.0 L780.9 262.0 L788.5 262.0 L796.2 262.0 L803.8 178.0 L811.4 262.0 L819.0 199.0 L826.6 220.0 L834.2 262.0 L841.8 262.0 L849.5 262.0 L857.1 262.0 L864.7 262.0 L872.3 262.0 L879.9 262.0 L887.5 209.5 L895.2 262.0 L902.8 262.0 L910.4 262.0 L918.0 262.0 L925.6 262.0 L933.2 262.0 L940.8 262.0 L948.5 199.0 L956.1 262.0 L963.7 262.0 L971.3 262.0 L978.9 262.0 L986.5 262.0 L994.2 262.0 L1001.8 262.0 L1009.4 262.0 L1017.0 262.0 L1024.6 262.0 L1032.2 262.0 L1039.8 262.0 L1047.5 262.0 L1055.1 262.0 L1062.7 262.0 L1070.3 262.0 L1077.9 262.0 L1085.5 262.0 L1093.2 262.0 L1100.8 178.0 L1108.4 220.0 L1116.0 241.0 V262.0 H720.0 Z" fill="url(#areaGlow)">
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.55;1" dur="2.6s" fill="freeze"/>
+  </path>
+  <path d="M720.0 262.0 L727.6 262.0 L735.2 262.0 L742.8 262.0 L750.5 262.0 L758.1 262.0 L765.7 262.0 L773.3 262.0 L780.9 262.0 L788.5 262.0 L796.2 262.0 L803.8 178.0 L811.4 262.0 L819.0 199.0 L826.6 220.0 L834.2 262.0 L841.8 262.0 L849.5 262.0 L857.1 262.0 L864.7 262.0 L872.3 262.0 L879.9 262.0 L887.5 209.5 L895.2 262.0 L902.8 262.0 L910.4 262.0 L918.0 262.0 L925.6 262.0 L933.2 262.0 L940.8 262.0 L948.5 199.0 L956.1 262.0 L963.7 262.0 L971.3 262.0 L978.9 262.0 L986.5 262.0 L994.2 262.0 L1001.8 262.0 L1009.4 262.0 L1017.0 262.0 L1024.6 262.0 L1032.2 262.0 L1039.8 262.0 L1047.5 262.0 L1055.1 262.0 L1062.7 262.0 L1070.3 262.0 L1077.9 262.0 L1085.5 262.0 L1093.2 262.0 L1100.8 178.0 L1108.4 220.0 L1116.0 241.0" fill="none" stroke="url(#accentGrad)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="100 100">
+    <animate attributeName="stroke-dashoffset" values="100;100;0" keyTimes="0;0.08;1" dur="2.4s" fill="freeze"/>
+  </path>
+
+  <!-- Pulsing Endpoint -->
+  <g>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.9;1" dur="2.6s" fill="freeze"/>
+    <circle cx="1116.0" cy="241.0" r="5.5" fill="#fdba74"/>
+    <circle cx="1116.0" cy="241.0" r="11" fill="#fb923c" opacity="0.35">
+      <animate attributeName="r" values="6;16;6" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="716" y="302" font-family="Consolas, monospace" font-size="14" font-weight="600" fill="#9ca3af">UPDATED DEC 2026  &#183;  GITHUB.COM/YADAVNEE</text>
 </svg>
