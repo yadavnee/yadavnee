@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Neeraj Yadav, full-stack, 3D web and AI developer">
+<defs>
+<linearGradient id="glow" x2="0%" y2="100%">
+<stop stop-color="#f97316" stop-opacity=".5"/>
+<stop offset="100%" stop-color="#f97316" stop-opacity=".02"/>
+</linearGradient>
+<linearGradient id="edge">
+<stop stop-color="#9a3412"/>
+<stop offset="1" stop-color="#fb923c"/>
+</linearGradient>
+</defs>
+<rect x="1" y="1" width="998" height="248" rx="18" fill="#09090b" stroke="#29292e"/>
+<path d="M52 36h54" stroke="#f97316" stroke-width="3"/>
+<text x="50" y="98" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" fill="#fafafa" text-anchor="start">neeraj yadav</text>
+<g opacity="1">
+<text x="52" y="151" font-family="Consolas,monospace" font-size="27" font-weight="600" fill="#fb923c" text-anchor="start">build more.</text>
+<rect x="239" y="129" width="3" height="27" fill="#fb923c">
+<animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
+</rect>
+<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="6s" begin="-6s" repeatCount="indefinite"/>
+</g>
+<g opacity="0">
+<text x="52" y="151" font-family="Consolas,monospace" font-size="27" font-weight="600" fill="#fb923c" text-anchor="start">break more.</text>
+<rect x="239" y="129" width="3" height="27" fill="#fb923c">
+<animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
+</rect>
+<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="6s" begin="-4s" repeatCount="indefinite"/>
+</g>
+<g opacity="0">
+<text x="52" y="151" font-family="Consolas,monospace" font-size="27" font-weight="600" fill="#fb923c" text-anchor="start">fix more.</text>
+<rect x="207" y="129" width="3" height="27" fill="#fb923c">
+<animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
+</rect>
+<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="6s" begin="-2s" repeatCount="indefinite"/>
+</g>
+<text x="52" y="197" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#a1a1aa" text-anchor="start">b.tech cse  &#183;  full-stack, 3d web &amp; ai</text>
+<path d="M530 42v166" stroke="#27272a"/>
+<text x="573" y="57" font-family="Consolas,monospace" font-size="14" font-weight="400" fill="#a1a1aa" text-anchor="start">PUBLIC CONTRIBUTIONS  /  52 WEEKS</text>
+<text x="572" y="101" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" fill="#fafafa" text-anchor="start">43</text>
+<text x="630" y="99" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#a1a1aa" text-anchor="start">across 16 active repositories</text>
+<path d="M575 179.0h374" stroke="#252528"/>
+<path d="M575 158.33333333333334h374" stroke="#252528"/>
+<path d="M575 137.66666666666666h374" stroke="#252528"/>
+<path d="M575 117.0h374" stroke="#252528"/>
+<path d="M575.0 179.0 L582.3 179.0 L589.7 179.0 L597.0 179.0 L604.3 179.0 L611.7 179.0 L619.0 179.0 L626.3 179.0 L633.7 179.0 L641.0 179.0 L648.3 117.0 L655.7 179.0 L663.0 132.5 L670.3 148.0 L677.7 179.0 L685.0 179.0 L692.3 179.0 L699.7 179.0 L707.0 179.0 L714.3 179.0 L721.7 179.0 L729.0 140.2 L736.3 179.0 L743.7 179.0 L751.0 179.0 L758.3 179.0 L765.7 179.0 L773.0 179.0 L780.3 179.0 L787.7 132.5 L795.0 179.0 L802.3 179.0 L809.7 179.0 L817.0 179.0 L824.3 179.0 L831.7 179.0 L839.0 179.0 L846.3 179.0 L853.7 179.0 L861.0 179.0 L868.3 179.0 L875.7 179.0 L883.0 179.0 L890.3 179.0 L897.7 179.0 L905.0 179.0 L912.3 179.0 L919.7 179.0 L927.0 179.0 L934.3 117.0 L941.7 148.0 L949.0 163.5 V179 H575Z" fill="url(#glow)">
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.8;1" dur="3.2s" fill="freeze"/>
+</path>
+<path d="M575.0 179.0 L582.3 179.0 L589.7 179.0 L597.0 179.0 L604.3 179.0 L611.7 179.0 L619.0 179.0 L626.3 179.0 L633.7 179.0 L641.0 179.0 L648.3 117.0 L655.7 179.0 L663.0 132.5 L670.3 148.0 L677.7 179.0 L685.0 179.0 L692.3 179.0 L699.7 179.0 L707.0 179.0 L714.3 179.0 L721.7 179.0 L729.0 140.2 L736.3 179.0 L743.7 179.0 L751.0 179.0 L758.3 179.0 L765.7 179.0 L773.0 179.0 L780.3 179.0 L787.7 132.5 L795.0 179.0 L802.3 179.0 L809.7 179.0 L817.0 179.0 L824.3 179.0 L831.7 179.0 L839.0 179.0 L846.3 179.0 L853.7 179.0 L861.0 179.0 L868.3 179.0 L875.7 179.0 L883.0 179.0 L890.3 179.0 L897.7 179.0 L905.0 179.0 L912.3 179.0 L919.7 179.0 L927.0 179.0 L934.3 117.0 L941.7 148.0 L949.0 163.5" fill="none" stroke="url(#edge)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="100 100">
+<animate attributeName="stroke-dashoffset" values="100;100;0" keyTimes="0;0.08;1" dur="2.9s" fill="freeze"/>
+</path>
+<g>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.94;1" dur="3.1s" fill="freeze"/>
+<circle cx="949" cy="163.5" r="4" fill="#fdba74"/>
+<circle cx="949" cy="163.5" r="8" fill="#fb923c" opacity=".3">
+<animate attributeName="r" values="5;13;5" dur="3s" repeatCount="indefinite"/>
+</circle>
+</g>
+<text x="574" y="214" font-family="Consolas,monospace" font-size="14" font-weight="400" fill="#a1a1aa" text-anchor="start">weekly totals  &#183;  through 30 dec 2026</text>
+</svg>
