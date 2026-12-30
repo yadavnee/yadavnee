@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/yadavnee">
-  <img src="./assets/banner.svg" alt="Neeraj Yadav — Full-Stack, 3D Web & AI Developer" width="100%" />
+  <img src="./assets/banner.svg" alt="Neeraj Yadav — Full-Stack Web Developer" width="100%" />
 </a>
 
 <br/><br/>
@@ -25,31 +25,43 @@
 # About Me
 
 <a href="https://github.com/yadavnee">
-  <img src="./assets/about-cards.svg" alt="Neeraj Yadav Overview — B.Sc. Computer Science, Full-Stack & 3D Web, Mumbai" width="100%" />
+  <img src="./assets/about-cards.svg" alt="Neeraj Yadav — B.Sc. Computer Science, Web Apps & 3D UI, Mumbai" width="100%" />
 </a>
 
 <br/><br/>
 
-> **B.Sc. Computer Science** student at **Thakur College of Science & Commerce, Mumbai University (2024–2027)** building responsive web interfaces, full-stack applications, interactive **3D browser experiences**, real-time **Socket.IO / WebRTC** platforms, **Generative AI** apps, and **Power BI** analytics dashboards.
->
-> Currently seeking **entry-level IT roles, Full-Stack / Frontend internships, QA, or Data Analytics opportunities** where I can ship reliable software and keep sharpening my engineering craft.
+I'm **Neeraj Yadav**, a third-year **B.Sc. Computer Science** student at **Thakur College of Science & Commerce, Mumbai University (2024–2027)**.
+
+I build full-stack web apps using **React**, **TypeScript**, **Node.js**, and **MongoDB** — along with interactive **3D pages** (Three.js, PlayCanvas), real-time **Socket.IO** apps, and **Power BI** reports.
+
+Right now I'm looking for an **internship or entry-level IT / web developer role** in Mumbai or remote where I can work on real products and learn with a good team.
+
+| Profile | Details |
+| :--- | :--- |
+| **Name** | Neeraj Yadav |
+| **Degree** | B.Sc. in Computer Science (3rd Year, Expected 2027) |
+| **College** | Thakur College of Science & Commerce, Mumbai University |
+| **Location** | Mumbai, Maharashtra, India |
+| **GitHub** | [github.com/yadavnee](https://github.com/yadavnee) |
+| **LinkedIn** | [linkedin.com/in/neeraj-yadav-a53a84458](https://www.linkedin.com/in/neeraj-yadav-a53a84458/) |
+| **Email** | [neerajjyadavv11@gmail.com](mailto:neerajjyadavv11@gmail.com) |
 
 ---
 
-# Featured Projects
+# Projects
 
 <table>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/yadavnee/money-book">
-        <img src="./assets/card-lombard.svg" alt="Lombard — 3D UPI Ledger" width="100%" />
+        <img src="./assets/card-lombard.svg" alt="Lombard — UPI Ledger" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/money-book"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://money-book-iups.onrender.com/"><b>Live App</b></a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/yadavnee/ipl">
-        <img src="./assets/card-ipl.svg" alt="Pavilion — 3D IPL Auction" width="100%" />
+        <img src="./assets/card-ipl.svg" alt="IPL Beta Auction" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/ipl"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://ipl-frem.onrender.com/"><b>Live App</b></a>
@@ -58,14 +70,14 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://gym-neearj.vercel.app">
-        <img src="./assets/card-fitness.svg" alt="Neeraj Fitness AI" width="100%" />
+        <img src="./assets/card-fitness.svg" alt="Neeraj Fitness" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/gym"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://gym-neearj.vercel.app"><b>Live App</b></a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/yadavnee/hospital">
-        <img src="./assets/card-hospital.svg" alt="Hospital & Clinic System" width="100%" />
+        <img src="./assets/card-hospital.svg" alt="Hospital & Clinic Portal" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/hospital"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://github.com/yadavnee/hospital-cl"><b>UI Variant</b></a>
@@ -74,14 +86,14 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://learn-karo.vercel.app">
-        <img src="./assets/card-learnkaro.svg" alt="LearnKaro Platform" width="100%" />
+        <img src="./assets/card-learnkaro.svg" alt="LearnKaro" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/learnKaro"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://learn-karo.vercel.app"><b>Live App</b></a>
     </td>
     <td width="50%" align="center">
       <a href="https://yadavnee.github.io/Aradhya_surgical/">
-        <img src="./assets/card-surgical.svg" alt="Aradhya Surgical Website" width="100%" />
+        <img src="./assets/card-surgical.svg" alt="Aradhya Surgical" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/Aradhya_surgical"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://yadavnee.github.io/Aradhya_surgical/"><b>Live Site</b></a>
@@ -91,23 +103,23 @@
 
 <br/>
 
-## More Shipped Builds & Analytics
+## More Projects
 
-| Project | Stack & Highlights | Links |
+| Project | What It Does | Links |
 | :--- | :--- | :--- |
-| **Neeraj Gym 3D** | Gen-Z 3D fitness web app with Three.js interactive hero canvas, Framer Motion portals & Prisma | [Repository](https://github.com/yadavnee/Neeraj-GYM) |
-| **Maa Bhagwati Steel** | Responsive business website presenting industrial steel products, services & enquiries | [Live Site](https://maa-bhagwati-steel.netlify.app/) |
-| **She Can Foundation** | Responsive NGO web platform with dark mode, 3D tilt cards & animated impact counters | [Repository](https://github.com/yadavnee/neerajfoundation) |
-| **Video Games Sales Dashboard** | Interactive **Power BI** analytics dashboard with KPI cards, matrices & multi-axis slicers | `Power BI · Data Viz` |
-| **Auto Theft Detection Sensor** | **Raspberry Pi** sensor-based vehicle-theft alerting architecture & hardware concept report | `IoT · Concept Report` |
+| **Neeraj Gym 3D** | 3D gym site with Three.js hero canvas, Framer Motion & Prisma | [GitHub](https://github.com/yadavnee/Neeraj-GYM) |
+| **Maa Bhagwati Steel** | Responsive business website for industrial steel products & enquiries | [Live Site](https://maa-bhagwati-steel.netlify.app/) |
+| **She Can Foundation** | NGO site with dark mode, 3D tilt cards & impact counters | [GitHub](https://github.com/yadavnee/neerajfoundation) |
+| **Video Games Sales Dashboard** | Power BI dashboard comparing global sales by console, genre & region | `Power BI` |
+| **Auto Theft Detection Sensor** | Raspberry Pi sensor-based vehicle theft alert concept report | `Concept Report` |
 
-<sub>Explore all 18 repositories on <a href="https://github.com/yadavnee?tab=repositories"><b>github.com/yadavnee</b></a>.</sub>
+<sub>See all 18 repositories on <a href="https://github.com/yadavnee?tab=repositories"><b>github.com/yadavnee</b></a>.</sub>
 
 ---
 
-# Tech Stack & Tools
+# Tech Stack
 
-### Frontend & 3D Web
+### Frontend & 3D
 <p>
   <img src="https://img.shields.io/badge/React-09090d?style=for-the-badge&logo=react&logoColor=f97316" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-09090d?style=for-the-badge&logo=typescript&logoColor=f97316" alt="TypeScript" />
@@ -122,7 +134,7 @@
   <img src="https://img.shields.io/badge/CSS3-09090d?style=for-the-badge&logo=css&logoColor=f97316" alt="CSS3" />
 </p>
 
-### Backend, Real-Time & Databases
+### Backend & Databases
 <p>
   <img src="https://img.shields.io/badge/Node.js-09090d?style=for-the-badge&logo=nodedotjs&logoColor=f97316" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-09090d?style=for-the-badge&logo=express&logoColor=f97316" alt="Express" />
@@ -135,7 +147,7 @@
   <img src="https://img.shields.io/badge/Java-09090d?style=for-the-badge&logo=openjdk&logoColor=f97316" alt="Java" />
 </p>
 
-### Data, AI & Deployment
+### Data, AI & Hosting
 <p>
   <img src="https://img.shields.io/badge/Google%20Gemini-09090d?style=for-the-badge&logo=googlegemini&logoColor=f97316" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/Power%20BI-09090d?style=for-the-badge" alt="Power BI" />
@@ -143,25 +155,25 @@
   <img src="https://img.shields.io/badge/Git-09090d?style=for-the-badge&logo=git&logoColor=f97316" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-09090d?style=for-the-badge&logo=github&logoColor=f97316" alt="GitHub" />
   <img src="https://img.shields.io/badge/Vercel-09090d?style=for-the-badge&logo=vercel&logoColor=f97316" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Render-09090d?style=for-the-badge&logo=render&logoColor=f97316" alt="Render" />
+  <img src="https://img.shields.io/badge/Render-09090d?style=for-the-badge&logo=render&logoColor=fb923c" alt="Render" />
   <img src="https://img.shields.io/badge/Netlify-09090d?style=for-the-badge&logo=netlify&logoColor=f97316" alt="Netlify" />
 </p>
 
 ---
 
-# Education & Certifications
+# Education & Certificates
 
-| Credential | Institution / Issuer | Timeline |
+| Credential | Institute | Year / Status |
 | :--- | :--- | :--- |
-| **B.Sc. in Computer Science** *(Pursuing, 3rd Year)* | Thakur College of Science & Commerce, Mumbai University | `2024 – 2027` |
-| **Java Programming** | Spoken Tutorial, IIT Bombay | Certified |
-| **Python Programming** | Spoken Tutorial, IIT Bombay | Certified |
-| **HTML & Web Basics** | Spoken Tutorial, IIT Bombay | Certified |
-| **Linux Fundamentals** | Thakur College of Science & Commerce (TCSC) | Certified |
+| **B.Sc. in Computer Science** *(3rd Year)* | Thakur College of Science & Commerce, Mumbai University | `2024 – 2027` |
+| **Java Programming** | Spoken Tutorial, IIT Bombay | Completed |
+| **Python Programming** | Spoken Tutorial, IIT Bombay | Completed |
+| **HTML & Web Basics** | Spoken Tutorial, IIT Bombay | Completed |
+| **Linux Fundamentals** | Thakur College of Science & Commerce (TCSC) | Completed |
 
 ---
 
-# GitHub Stats & Activity
+# GitHub Stats
 
 <div align="center">
 
@@ -180,7 +192,7 @@
 
 ---
 
-## Connect With Me
+## Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-github.com%2Fyadavnee-09090d?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/yadavnee)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Neeraj%20Yadav-09090d?style=for-the-badge&logo=linkedin&logoColor=f97316)](https://www.linkedin.com/in/neeraj-yadav-a53a84458/)
@@ -192,6 +204,6 @@
 
 <br/><br/>
 
-<sub><b>Neeraj Yadav</b> · Mumbai, India · Always learning, always shipping.</sub>
+<sub>Neeraj Yadav · Mumbai, India</sub>
 
 </div>
