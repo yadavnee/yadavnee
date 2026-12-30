@@ -26,20 +26,20 @@
   <rect x="42" y="132" width="52" height="4" rx="2" fill="#F2C811"/>
   <text x="42" y="158" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#9CA3AF">PUBLIC REPOSITORIES</text>
   <text x="42" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#F9FAFB">18</text>
-  <text x="42" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#D1D5DB">1.61 MB source across 4 languages</text>
+  <text x="42" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#D1D5DB">1.87 MB source across 5 languages</text>
 
   <!-- KPI 2 -->
   <rect x="316" y="116" width="276" height="170" rx="10" fill="#1B1D24" stroke="#2C303C" stroke-width="1.5"/>
   <rect x="334" y="132" width="52" height="4" rx="2" fill="#01B8AA"/>
   <text x="334" y="158" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#9CA3AF">2026 CONTRIBUTIONS</text>
-  <text x="334" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#F9FAFB">50</text>
-  <text x="334" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#D1D5DB">32 commits  &#183;  Peak Dec (21)</text>
+  <text x="334" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#F9FAFB">103</text>
+  <text x="334" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#D1D5DB">85 commits  &#183;  Peak Dec (74)</text>
 
   <!-- KPI 3 -->
   <rect x="608" y="116" width="276" height="170" rx="10" fill="#1B1D24" stroke="#2C303C" stroke-width="1.5"/>
   <rect x="626" y="132" width="52" height="4" rx="2" fill="#38BDF8"/>
   <text x="626" y="158" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#9CA3AF">LIVE DEPLOYED SITES</text>
-  <text x="626" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#F9FAFB">6</text>
+  <text x="626" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#F9FAFB">7</text>
   <text x="626" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#D1D5DB">Render &#183; Vercel &#183; Netlify &#183; Pages</text>
 
   <!-- KPI 4 -->
