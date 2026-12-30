@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-label="Neeraj Yadav — B.Sc. Computer Science Student">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="55%" stop-color="#09090f"/>
+      <stop offset="100%" stop-color="#0e0c14"/>
+    </linearGradient>
+    <radialGradient id="ambientGlow" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#ea580c" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="50%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fdba74"/>
+    </linearGradient>
+    <linearGradient id="areaGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="346" rx="28" fill="url(#bgGrad)" stroke="#2a2a38" stroke-width="3"/>
+  <rect x="2" y="2" width="1196" height="346" rx="28" fill="url(#ambientGlow)"/>
+
+  <rect x="48" y="44" width="76" height="6" rx="3" fill="url(#accentGrad)"/>
+  <text x="140" y="53" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#a1a1aa">MUMBAI, INDIA</text>
+
+  <text x="48" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="800" fill="#ffffff">Neeraj Yadav</text>
+  <text x="50" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#fb923c">Computer Science Student &amp; Web Developer</text>
+
+  <rect x="48" y="216" width="560" height="44" rx="14" fill="#101018" stroke="#262635" stroke-width="2"/>
+  <text x="68" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#d4d4d8">B.Sc. Computer Science (2024&#x2013;2027) &#183; Thakur College, Mumbai</text>
+
+  <text x="50" y="300" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#9ca3af">HTML &#183; CSS &#183; JAVASCRIPT &#183; REACT &#183; NODE.JS &#183; MONGODB</text>
+
+  <rect x="684" y="30" width="468" height="290" rx="22" fill="#0d0d14" stroke="#2a2a38" stroke-width="2.5"/>
+  <text x="716" y="70" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#fb923c">LAST 52 WEEKS</text>
+  <text x="716" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" fill="#ffffff">43</text>
+  <text x="792" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#e4e4e7">contributions</text>
+  <text x="792" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#9ca3af">18 public repositories</text>
+
+  <path d="M720 258 H1116" stroke="#232330" stroke-width="1.5"/>
+  <path d="M720 230 H1116" stroke="#232330" stroke-width="1.5"/>
+  <path d="M720 202 H1116" stroke="#232330" stroke-width="1.5"/>
+  <path d="M720 174 H1116" stroke="#232330" stroke-width="1.5"/>
+
+  <path d="M720.0 258.0 L727.6 258.0 L735.2 258.0 L742.8 258.0 L750.5 258.0 L758.1 258.0 L765.7 258.0 L773.3 258.0 L780.9 258.0 L788.5 258.0 L796.2 258.0 L803.8 174.0 L811.4 258.0 L819.0 195.0 L826.6 216.0 L834.2 258.0 L841.8 258.0 L849.5 258.0 L857.1 258.0 L864.7 258.0 L872.3 258.0 L879.9 258.0 L887.5 205.5 L895.2 258.0 L902.8 258.0 L910.4 258.0 L918.0 258.0 L925.6 258.0 L933.2 258.0 L940.8 258.0 L948.5 195.0 L956.1 258.0 L963.7 258.0 L971.3 258.0 L978.9 258.0 L986.5 258.0 L994.2 258.0 L1001.8 258.0 L1009.4 258.0 L1017.0 258.0 L1024.6 258.0 L1032.2 258.0 L1039.8 258.0 L1047.5 258.0 L1055.1 258.0 L1062.7 258.0 L1070.3 258.0 L1077.9 258.0 L1085.5 258.0 L1093.2 258.0 L1100.8 174.0 L1108.4 216.0 L1116.0 237.0 V258.0 H720.0 Z" fill="url(#areaGlow)">
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.55;1" dur="2.2s" fill="freeze"/>
+  </path>
+  <path d="M720.0 258.0 L727.6 258.0 L735.2 258.0 L742.8 258.0 L750.5 258.0 L758.1 258.0 L765.7 258.0 L773.3 258.0 L780.9 258.0 L788.5 258.0 L796.2 258.0 L803.8 174.0 L811.4 258.0 L819.0 195.0 L826.6 216.0 L834.2 258.0 L841.8 258.0 L849.5 258.0 L857.1 258.0 L864.7 258.0 L872.3 258.0 L879.9 258.0 L887.5 205.5 L895.2 258.0 L902.8 258.0 L910.4 258.0 L918.0 258.0 L925.6 258.0 L933.2 258.0 L940.8 258.0 L948.5 195.0 L956.1 258.0 L963.7 258.0 L971.3 258.0 L978.9 258.0 L986.5 258.0 L994.2 258.0 L1001.8 258.0 L1009.4 258.0 L1017.0 258.0 L1024.6 258.0 L1032.2 258.0 L1039.8 258.0 L1047.5 258.0 L1055.1 258.0 L1062.7 258.0 L1070.3 258.0 L1077.9 258.0 L1085.5 258.0 L1093.2 258.0 L1100.8 174.0 L1108.4 216.0 L1116.0 237.0" fill="none" stroke="url(#accentGrad)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="100 100">
+    <animate attributeName="stroke-dashoffset" values="100;100;0" keyTimes="0;0.08;1" dur="2.0s" fill="freeze"/>
+  </path>
+
+  <g>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.9;1" dur="2.2s" fill="freeze"/>
+    <circle cx="1116.0" cy="237.0" r="5.5" fill="#fdba74"/>
+    <circle cx="1116.0" cy="237.0" r="11" fill="#fb923c" opacity="0.35">
+      <animate attributeName="r" values="6;16;6" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="716" y="298" font-family="Consolas, monospace" font-size="14" font-weight="600" fill="#9ca3af">github.com/yadavnee</text>
+</svg>

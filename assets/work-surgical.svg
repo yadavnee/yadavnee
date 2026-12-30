@@ -10,15 +10,15 @@
     </linearGradient>
   </defs>
   <rect x="2" y="2" width="576" height="246" rx="24" fill="url(#cbg)" stroke="#2c2c3c" stroke-width="3"/>
-  <rect x="30" y="24" width="60" height="6" rx="3" fill="url(#bar)"/>
-  <text x="104" y="32" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.1" fill="#fb923c">CLIENT WEBSITE</text>
+  <rect x="30" y="24" width="56" height="6" rx="3" fill="url(#bar)"/>
+  <text x="100" y="32" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#fb923c">CLIENT SITE</text>
   <text x="30" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff">Aradhya Surgical</text>
-  <text x="30" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#d4d4d8">Multi-page business site for surgical tools,</text>
-  <text x="30" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#d4d4d8">repair services, product info, and enquiries.</text>
+  <text x="30" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#d4d4d8">Business website for surgical instruments,</text>
+  <text x="30" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#d4d4d8">repair services, and enquiry forms.</text>
   <rect x="30" y="190" width="84" height="32" rx="10" fill="#151522" stroke="#2f2f42" stroke-width="2"/><text x="72.0" y="211" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e4e4e7" text-anchor="middle">HTML5</text>
   <rect x="124" y="190" width="84" height="32" rx="10" fill="#151522" stroke="#2f2f42" stroke-width="2"/><text x="166.0" y="211" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e4e4e7" text-anchor="middle">CSS3</text>
   <rect x="218" y="190" width="116" height="32" rx="10" fill="#151522" stroke="#2f2f42" stroke-width="2"/><text x="276.0" y="211" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e4e4e7" text-anchor="middle">JAVASCRIPT</text>
   <rect x="344" y="190" width="98" height="32" rx="10" fill="#151522" stroke="#2f2f42" stroke-width="2"/><text x="393.0" y="211" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e4e4e7" text-anchor="middle">GH PAGES</text>
-  <rect x="430" y="18" width="122" height="32" rx="12" fill="#f97316"/>
-  <text x="491" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#09090b" text-anchor="middle">OPEN REPO -></text>
+  <rect x="434" y="18" width="118" height="32" rx="12" fill="#f97316"/>
+  <text x="493" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#09090b" text-anchor="middle">LIVE SITE</text>
 </svg>
