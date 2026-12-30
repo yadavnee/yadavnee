@@ -26,7 +26,7 @@
 
   <rect x="48" y="42" width="84" height="6" rx="3" fill="url(#accentGrad)"/>
 
-  <rect x="150" y="31" width="332" height="28" rx="14" fill="#13131c" stroke="#2d2d3d" stroke-width="2"/>
+  <rect x="150" y="31" width="338" height="28" rx="14" fill="#13131c" stroke="#2d2d3d" stroke-width="2"/>
   <circle cx="170" cy="45" r="5" fill="#22c55e">
     <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
@@ -57,7 +57,7 @@
   </g>
 
   <rect x="48" y="226" width="560" height="44" rx="14" fill="#101018" stroke="#262635" stroke-width="2"/>
-  <text x="68" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#d4d4d8">B.Sc. Computer Science (2024&#x2013;2027)  &#183;  Mumbai, India</text>
+  <text x="68" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#d4d4d8">B.Sc. Computer Science &#183; TCSC, Mumbai University</text>
 
   <text x="50" y="310" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#9ca3af">REACT  &#183;  TYPESCRIPT  &#183;  NODE.JS  &#183;  THREE.JS  &#183;  MONGODB  &#183;  POWER BI</text>
 

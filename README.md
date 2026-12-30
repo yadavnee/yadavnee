@@ -1,22 +1,22 @@
 <div align="center">
 
 <a href="https://github.com/yadavnee">
-  <img src="./assets/banner.svg" alt="Neeraj Yadav — Full-Stack Web Developer" width="100%" />
+  <img src="./assets/banner-dark.svg" alt="Neeraj Yadav — Full-Stack Web Developer" width="100%" />
 </a>
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-yadavnee-09090d?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/yadavnee)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Neeraj%20Yadav-09090d?style=for-the-badge&logo=linkedin&logoColor=f97316)](https://www.linkedin.com/in/neeraj-yadav-a53a84458/)
-[![Gmail](https://img.shields.io/badge/Email-neerajjyadavv11%40gmail.com-09090d?style=for-the-badge&logo=gmail&logoColor=f97316)](mailto:neerajjyadavv11@gmail.com)
-[![Followers](https://img.shields.io/github/followers/yadavnee?style=for-the-badge&logo=github&logoColor=f97316&color=09090d&labelColor=09090d)](https://github.com/yadavnee?tab=followers)
+[![GitHub](https://img.shields.io/badge/GitHub-yadavnee-09090d?style=for-the-badge&labelColor=161622&logo=github&logoColor=f97316)](https://github.com/yadavnee)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Neeraj%20Yadav-09090d?style=for-the-badge&labelColor=161622&logo=linkedin&logoColor=f97316)](https://www.linkedin.com/in/neeraj-yadav-a53a84458/)
+[![Gmail](https://img.shields.io/badge/Email-Gmail-09090d?style=for-the-badge&labelColor=161622&logo=gmail&logoColor=f97316)](mailto:neerajjyadavv11@gmail.com)
+[![Followers](https://img.shields.io/github/followers/yadavnee?style=for-the-badge&labelColor=161622&color=09090d&logo=github&logoColor=f97316)](https://github.com/yadavnee?tab=followers)
 
 <br/>
 
-[![Lombard Live](https://img.shields.io/badge/Live-Lombard%203D-09090d?style=for-the-badge&logo=render&logoColor=fb923c)](https://money-book-iups.onrender.com/)
-[![IPL Auction Live](https://img.shields.io/badge/Live-IPL%20Auction-09090d?style=for-the-badge&logo=render&logoColor=fb923c)](https://ipl-frem.onrender.com/)
-[![Neeraj Fitness Live](https://img.shields.io/badge/Live-Neeraj%20Fitness-09090d?style=for-the-badge&logo=vercel&logoColor=fb923c)](https://gym-neearj.vercel.app)
-[![LearnKaro Live](https://img.shields.io/badge/Live-LearnKaro-09090d?style=for-the-badge&logo=vercel&logoColor=fb923c)](https://learn-karo.vercel.app)
+[![Lombard Live](https://img.shields.io/badge/Live-Lombard%203D-09090d?style=for-the-badge&labelColor=161622&logo=render&logoColor=fb923c)](https://money-book-iups.onrender.com/)
+[![IPL Auction Live](https://img.shields.io/badge/Live-IPL%20Auction-09090d?style=for-the-badge&labelColor=161622&logo=render&logoColor=fb923c)](https://ipl-frem.onrender.com/)
+[![Neeraj Fitness Live](https://img.shields.io/badge/Live-Neeraj%20Fitness-09090d?style=for-the-badge&labelColor=161622&logo=vercel&logoColor=fb923c)](https://gym-neearj.vercel.app)
+[![LearnKaro Live](https://img.shields.io/badge/Live-LearnKaro-09090d?style=for-the-badge&labelColor=161622&logo=vercel&logoColor=fb923c)](https://learn-karo.vercel.app)
 
 </div>
 
@@ -25,7 +25,7 @@
 # About Me
 
 <a href="https://github.com/yadavnee">
-  <img src="./assets/about-cards.svg" alt="Neeraj Yadav — B.Sc. Computer Science, Web Apps & 3D UI, Mumbai" width="100%" />
+  <img src="./assets/about-dark.svg" alt="Neeraj Yadav — B.Sc. Computer Science, Web Apps & 3D UI, Mumbai" width="100%" />
 </a>
 
 <br/><br/>
@@ -54,14 +54,14 @@ Right now I'm looking for an **internship or entry-level IT / web developer role
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/yadavnee/money-book">
-        <img src="./assets/card-lombard.svg" alt="Lombard — UPI Ledger" width="100%" />
+        <img src="./assets/project-lombard.svg" alt="Lombard — UPI Ledger" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/money-book"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://money-book-iups.onrender.com/"><b>Live App</b></a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/yadavnee/ipl">
-        <img src="./assets/card-ipl.svg" alt="IPL Beta Auction" width="100%" />
+        <img src="./assets/project-ipl.svg" alt="IPL Beta Auction" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/ipl"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://ipl-frem.onrender.com/"><b>Live App</b></a>
@@ -70,14 +70,14 @@ Right now I'm looking for an **internship or entry-level IT / web developer role
   <tr>
     <td width="50%" align="center">
       <a href="https://gym-neearj.vercel.app">
-        <img src="./assets/card-fitness.svg" alt="Neeraj Fitness" width="100%" />
+        <img src="./assets/project-fitness.svg" alt="Neeraj Fitness" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/gym"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://gym-neearj.vercel.app"><b>Live App</b></a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/yadavnee/hospital">
-        <img src="./assets/card-hospital.svg" alt="Hospital & Clinic Portal" width="100%" />
+        <img src="./assets/project-hospital.svg" alt="Hospital & Clinic Portal" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/hospital"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://github.com/yadavnee/hospital-cl"><b>UI Variant</b></a>
@@ -86,14 +86,14 @@ Right now I'm looking for an **internship or entry-level IT / web developer role
   <tr>
     <td width="50%" align="center">
       <a href="https://learn-karo.vercel.app">
-        <img src="./assets/card-learnkaro.svg" alt="LearnKaro" width="100%" />
+        <img src="./assets/project-learnkaro.svg" alt="LearnKaro" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/learnKaro"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://learn-karo.vercel.app"><b>Live App</b></a>
     </td>
     <td width="50%" align="center">
       <a href="https://yadavnee.github.io/Aradhya_surgical/">
-        <img src="./assets/card-surgical.svg" alt="Aradhya Surgical" width="100%" />
+        <img src="./assets/project-surgical.svg" alt="Aradhya Surgical" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/yadavnee/Aradhya_surgical"><b>Source Code</b></a> &nbsp;·&nbsp; <a href="https://yadavnee.github.io/Aradhya_surgical/"><b>Live Site</b></a>
@@ -194,9 +194,9 @@ Right now I'm looking for an **internship or entry-level IT / web developer role
 
 ## Contact
 
-[![GitHub](https://img.shields.io/badge/GitHub-github.com%2Fyadavnee-09090d?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/yadavnee)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Neeraj%20Yadav-09090d?style=for-the-badge&logo=linkedin&logoColor=f97316)](https://www.linkedin.com/in/neeraj-yadav-a53a84458/)
-[![Gmail](https://img.shields.io/badge/Email-neerajjyadavv11%40gmail.com-09090d?style=for-the-badge&logo=gmail&logoColor=f97316)](mailto:neerajjyadavv11@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-yadavnee-09090d?style=for-the-badge&labelColor=161622&logo=github&logoColor=f97316)](https://github.com/yadavnee)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Neeraj%20Yadav-09090d?style=for-the-badge&labelColor=161622&logo=linkedin&logoColor=f97316)](https://www.linkedin.com/in/neeraj-yadav-a53a84458/)
+[![Gmail](https://img.shields.io/badge/Email-neerajjyadavv11%40gmail.com-09090d?style=for-the-badge&labelColor=161622&logo=gmail&logoColor=f97316)](mailto:neerajjyadavv11@gmail.com)
 
 <br/>
 
